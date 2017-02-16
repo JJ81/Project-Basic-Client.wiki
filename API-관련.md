@@ -1,1 +1,1 @@
-Welcome to the HC-Mobile wiki!
+작성된 API 문서를 공유한다.
