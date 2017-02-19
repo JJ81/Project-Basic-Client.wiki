@@ -1,1 +1,1 @@
-Welcome to the HC-Mobile wiki!
+새로운 저장소로 이동함. => [INTERTODAY](https://github.com/INTERTODAY)
